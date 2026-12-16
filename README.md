@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shreyasskumbarcs25-bms/Leetcode_Solutions_SK/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [2073-time-needed-to-buy-tickets](https://github.com/shreyasskumbarcs25-bms/Leetcode_Solutions_SK/tree/master/2073-time-needed-to-buy-tickets) |
 ## Queue
 |  |
@@ -21,4 +22,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/shreyasskumbarcs25-bms/Leetcode_Solutions_SK/tree/master/0061-rotate-list) |
+## Hash Table
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shreyasskumbarcs25-bms/Leetcode_Solutions_SK/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shreyasskumbarcs25-bms/Leetcode_Solutions_SK/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shreyasskumbarcs25-bms/Leetcode_Solutions_SK/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/shreyasskumbarcs25-bms/Leetcode_Solutions_SK/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 <!---LeetCode Topics End-->
